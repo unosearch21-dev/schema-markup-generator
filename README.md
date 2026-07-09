@@ -1,5 +1,4 @@
 # schema-markup-generator
-Generate JSON-LD schema markup (LocalBusiness, FAQPage, Article, Review) for SEO — by Uno Search)
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
